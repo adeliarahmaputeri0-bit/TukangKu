@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#3D7A78</color>
+    <color name="dark">#1F4D4B</color>
+    <color name="light">#E1EFEC</color>
+    <color name="avatar">#D5E8E4</color>
+    <color name="bgchat">#F0F5F4</color>
+    <color name="gold">#C9A227</color>
+    <color name="gray">#888888</color>
+    <color name="stroke">#E0E0E0</color>
+    <color name="line">#D0D0D0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="redbg">#F8DADA</color>
+    <color name="redtext">#9B2C2C</color>
+</resources>

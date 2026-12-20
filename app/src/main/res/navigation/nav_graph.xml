@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" app:startDestination="@id/loginFragment">
+    <fragment android:id="@+id/loginFragment" android:name="com.tukangku.app.ui.LoginFragment"/>
+    <fragment android:id="@+id/registerFragment" android:name="com.tukangku.app.ui.RegisterFragment"/>
+    <fragment android:id="@+id/homeFragment" android:name="com.tukangku.app.ui.HomeFragment"/>
+    <fragment android:id="@+id/workerListFragment" android:name="com.tukangku.app.ui.WorkerListFragment"/>
+    <fragment android:id="@+id/workerDetailFragment" android:name="com.tukangku.app.ui.WorkerDetailFragment"/>
+    <fragment android:id="@+id/orderFormFragment" android:name="com.tukangku.app.ui.OrderFormFragment"/>
+    <fragment android:id="@+id/orderStatusFragment" android:name="com.tukangku.app.ui.OrderStatusFragment"/>
+    <fragment android:id="@+id/reviewFragment" android:name="com.tukangku.app.ui.ReviewFragment"/>
+    <fragment android:id="@+id/chatFragment" android:name="com.tukangku.app.ui.ChatFragment"/>
+    <fragment android:id="@+id/chatListFragment" android:name="com.tukangku.app.ui.ChatListFragment"/>
+    <fragment android:id="@+id/orderListFragment" android:name="com.tukangku.app.ui.OrderListFragment"/>
+    <fragment android:id="@+id/customerProfileFragment" android:name="com.tukangku.app.ui.CustomerProfileFragment"/>
+    <fragment android:id="@+id/incomingFragment" android:name="com.tukangku.app.ui.IncomingFragment"/>
+    <fragment android:id="@+id/manageOrderFragment" android:name="com.tukangku.app.ui.ManageOrderFragment"/>
+    <fragment android:id="@+id/workerProfileFragment" android:name="com.tukangku.app.ui.WorkerProfileFragment"/>
+</navigation>
